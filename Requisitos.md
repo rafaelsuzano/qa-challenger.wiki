@@ -36,8 +36,10 @@ python teste.py
 ----------------------------------------------------------------------
 Ran 8 tests in 0:01:31
 
-OK
-Generating HTML reports...
+ OK
+ 
+ Generating HTML reports...
+ 
 QA-challenger.html
 ---------------------------------------------------------------------
 Ran 0 tests in 0.000s
