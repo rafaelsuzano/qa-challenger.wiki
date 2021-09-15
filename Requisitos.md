@@ -2,10 +2,10 @@ Welcome to the qa-challenger wiki!
 
 Como executar a automação Qa-Challenger Novatics
 
-Verificar a versão do chrome:
+Verificar a versão do chrome: Version 93.0.4577.82 (Official Build) (64-bit)
 
-Download do chrome drive:
-
+Download do chrome drive: ChromeDriver 93.0.4577.63
+https://chromedriver.chromium.org/downloads
 
 Clonar o repositório :
 
@@ -18,11 +18,10 @@ pip install unittest
 pip install html-testRunner
 pip install selenium
 
-
 Executar a command line
 python teste.py
 
-Running tests
+ Running tests
 ----------------------------------------------------------------------
  test_TU01 (qa_challenger.Test_qa_challenger) ... OK (10.227331)s
  test_TU02 (qa_challenger.Test_qa_challenger) ... OK (3.849043)s
@@ -42,6 +41,9 @@ QA-challenger.html
 ---------------------------------------------------------------------
 Ran 0 tests in 0.000s
 OK
+
+Após a execução dos testes é gerado o relatório QA-challenger.html no diretório report e print no diretório ScreenShots.
+ 
 
 
 
