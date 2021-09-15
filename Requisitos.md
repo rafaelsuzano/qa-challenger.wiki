@@ -41,6 +41,7 @@ Ran 8 tests in 0:01:31
  Generating HTML reports...
  
   QA-challenger.html
+
 ---------------------------------------------------------------------
 Ran 0 tests in 0.000s
 OK
