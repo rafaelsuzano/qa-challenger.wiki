@@ -21,7 +21,7 @@ pip install selenium
 Executar a command line
 python teste.py
 
- Running tests
+  Running tests
 ----------------------------------------------------------------------
  test_TU01 (qa_challenger.Test_qa_challenger) ... OK (10.227331)s
  test_TU02 (qa_challenger.Test_qa_challenger) ... OK (3.849043)s
